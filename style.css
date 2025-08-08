@@ -13,8 +13,10 @@ body {
 .container {
   max-width: 500px;
   width: 100%;
-  margin: auto;
+  margin-left: auto;
+  margin-right: auto;
   padding: 20px;
+  box-sizing: border-box;
 }
 
 .logo {
@@ -64,6 +66,7 @@ h2 small {
   cursor: pointer;
   font-size: 13px;
   transition: all 0.2s;
+  box-sizing: border-box;
 }
 
 .opt-btn.active {
@@ -86,6 +89,7 @@ input {
   background: #111;
   color: #fff;
   font-size: 14px;
+  box-sizing: border-box;
 }
 
 .calculate-btn {
@@ -98,6 +102,7 @@ input {
   font-size: 16px;
   cursor: pointer;
   margin-top: 16px;
+  box-sizing: border-box;
 }
 
 .calculate-btn:hover {
@@ -133,7 +138,17 @@ footer .icon {
 @media (max-width: 480px) {
   .container {
     max-width: 100%;
-    padding: 15px 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+  }
+
+  .opt-btn, input, .calculate-btn {
+    box-sizing: border-box;
   }
 
   h1 {
