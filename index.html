@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Calculadora de MACROS B9</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <img src="logo-branco.png" alt="Logo B9" class="logo" />
+
+    <h1>Calculadora de MACROS B9</h1>
+    <p class="subtitle">(carbos, proteínas, gorduras, kcal, água)</p>
+
+    <form id="macro-form">
+      <!-- Sexo -->
+      <h2>Sexo</h2>
+      <div class="group">
+        <button type="button" class="opt-btn" data-group="gender" data-value="female">FEMININO</button>
+        <button type="button" class="opt-btn" data-group="gender" data-value="male">MASCULINO</button>
+      </div>
+
+      <!-- Dados básicos -->
+      <input type="number" id="age" placeholder="Idade (anos)" required />
+      <input type="number" id="height" placeholder="Altura (cm)" required />
+      <input type="number" id="weight" placeholder="Peso (kg)" required />
+
+      <!-- Objetivo -->
+      <h2>Qual seu objetivo?</h2>
+      <div class="group">
+        <button type="button" class="opt-btn" data-group="goal" data-value="cut">SECAR / DEFINIR</button>
+        <button type="button" class="opt-btn" data-group="goal" data-value="maintain">MANTER PESO</button>
+        <button type="button" class="opt-btn" data-group="goal" data-value="bulk">GANHAR MASSA / PESO</button>
+      </div>
+
+      <!-- Treino -->
+      <h2>Treino Intenso<br /><small></small></h2>
+      <div class="group">
+        <button type="button" class="opt-btn" data-group="training" data-value="3">3X POR SEMANA</button>
+        <button type="button" class="opt-btn" data-group="training" data-value="4.5">4-5X POR SEMANA</button>
+        <button type="button" class="opt-btn" data-group="training" data-value="6">6X POR SEMANA</button>
+      </div>
+
+      <!-- Cardio -->
+      <h2>Cardio (esteira / caminhada ~30min)<br /><small></small></h2>
+      <div class="group">
+        <button type="button" class="opt-btn" data-group="cardio" data-value="2">2X POR SEMANA</button>
+        <button type="button" class="opt-btn" data-group="cardio" data-value="5">5X POR SEMANA</button>
+        <button type="button" class="opt-btn" data-group="cardio" data-value="6">6X POR SEMANA</button>
+      </div>
+
+      <!-- Atividade diária -->
+      <h2>Passa a maior parte do dia (trabalho/casa)?</h2>
+      <div class="group">
+        <button type="button" class="opt-btn" data-group="daily" data-value="1.2">SENTADO / DEITADO</button>
+        <button type="button" class="opt-btn" data-group="daily" data-value="1.4">MOVIMENTANDO / EM PÉ</button>
+        <button type="button" class="opt-btn" data-group="daily" data-value="1.6">BRAÇAL / INTENSO</button>
+      </div>
+
+      <button type="submit" class="calculate-btn">CALCULAR</button>
+    </form>
+
+    <div id="result"></div>
+  </div>
+
+  <footer>
+    <a href="https://www.instagram.com/b9personaltrainer/" target="_blank">
+      <img src="instagram.png" alt="Instagram" class="icon" /> @b9personaltrainer
+    </a>
+    <p>Por Breno Nonato – Todos os direitos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
